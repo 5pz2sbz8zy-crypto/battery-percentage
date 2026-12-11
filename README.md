@@ -2,9 +2,45 @@
 
 By Soupla · Version 1.0.0 · [Français](README.fr.md)
 
-Displays an estimated battery percentage beside the stock battery icon in native menus and Now Playing. Readings are averaged over up to 60 seconds. Supports light and dark themes, charging, and automatic shortening of long titles. Toggle it under Settings > Appearance > Battery % (Settings directly if Appearance is unavailable).
+Displays an estimated battery percentage beside the stock battery icon in native menus and Now Playing.
 
-Tested on iPod Classic 6th generation with RepriseOS 0.5.3 and Appearance 0.1.7. Other models and third-party screens are not verified; Cover Grid does not display the percentage. The value is an estimate, not a calibrated measurement.
+## Features
+
+- Battery percentage in the status bar.
+- Light and dark mode support.
+- Battery level smoothing over up to 60 seconds.
+- Charging and playback compatibility.
+- Automatic shortening of long menu titles.
+- On/Off toggle in Settings > Appearance > Battery %.
+- Persistent settings without restarting.
+
+## Screenshots
+
+| Light mode | Dark mode |
+| :---: | :---: |
+| ![Light mode](screenshots/menu-light.png) | ![Dark mode](screenshots/menu-dark.png) |
+| **Now Playing** | **Appearance settings** |
+| ![Now Playing](screenshots/now-playing.png) | ![Settings](screenshots/settings.png) |
+
+## Compatibility
+
+Tested on iPod Classic 6th generation with RepriseOS 0.5.3 and Appearance 0.1.7.
+
+Other iPod models and third-party screens have not yet been tested.
+
+The displayed battery percentage is an estimate, not a calibrated measurement.
+
+## Download
+
+[Download Battery Percentage v1.0.0](https://github.com/5pz2sbz8zy-crypto/battery-percentage/releases/latest)
+
+## Installation
+
+1. Download `battery.rvx`.
+2. Copy it to `/Reprise/Extensions/` on your iPod.
+3. Restart your iPod.
+
+To uninstall, remove the file and restart.
 
 ## Build
 
@@ -15,8 +51,8 @@ export PATH="/ucrt64/bin:$PATH"
 make SDK=/c/RepriseOS/repriseos-0.5.3/rvx-sdk CROSS_COMPILE=arm-none-eabi-
 ```
 
-## Install
+## License
 
-Copy `build/battery.rvx` to `/Reprise/Extensions/` on the iPod, replacing any previous version, and restart. To uninstall, remove the file and restart.
+GPL-3.0-only.
 
-License: GPL-3.0-only.
+Developed by Soupla.
