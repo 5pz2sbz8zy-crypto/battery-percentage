@@ -1,3 +1,20 @@
 details = "Displays an estimated battery percentage next to the stock battery icon in native menus and Now Playing. Supports light and dark themes, smooths readings over 60 seconds, and can be toggled in Settings > Appearance > Battery %. Tested on iPod Classic 6th generation with RepriseOS 0.5.3."
+
 author_handle = "5pz2sbz8zy-crypto"
 min_repriseos = "0.5.3"
+
+[[screenshots]]
+file = "screenshots/menu-light.png"
+alt = "Battery percentage in light mode"
+
+[[screenshots]]
+file = "screenshots/menu-dark.png"
+alt = "Battery percentage in dark mode"
+
+[[screenshots]]
+file = "screenshots/now-playing.png"
+alt = "Battery percentage on the Now Playing screen"
+
+[[screenshots]]
+file = "screenshots/settings.png"
+alt = "Battery percentage toggle in Appearance settings"
