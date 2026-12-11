@@ -20,7 +20,8 @@ static const struct rv_menu_entry entries[] = {
     RV_MENU_ENTRY(RV_MENU_SETTINGS, RV_SETTINGS_LEGAL,
         RV_ROW_SETTING("Battery %", KEY_SHOW_PERCENTAGE),
         .host = "appearance", .host_screen = "appearance", .host_after = "now-playing-cover",
-        .pane = RV_PANE(.caption_setting = KEY_SHOW_PERCENTAGE)),
+        .pane = RV_PANE(.caption_setting = KEY_SHOW_PERCENTAGE,
+                        .bitmap = RV_BITMAP("battery-icon"))),
 };
 
 /* Draw only after the known status bar background has been copied. */
