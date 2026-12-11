@@ -18,3 +18,7 @@ alt = "Battery percentage on the Now Playing screen"
 [[screenshots]]
 file = "screenshots/settings.png"
 alt = "Battery percentage toggle in Appearance settings"
+
+[[screenshots]]
+file = "screenshots/settings-dark.png"
+alt = "Battery percentage toggle in dark mode"
