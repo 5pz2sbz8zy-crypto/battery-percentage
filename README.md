@@ -50,6 +50,11 @@ Use the RepriseOS 0.5.3 RVX SDK and ARM GNU toolchain. In MSYS2 MSYS, with the t
 export PATH="/ucrt64/bin:$PATH"
 make SDK=/c/RepriseOS/repriseos-0.5.3/rvx-sdk CROSS_COMPILE=arm-none-eabi-
 ```
+## Development & AI Assistance
+
+This extension was developed by Soupla with the assistance of OpenAI's ChatGPT for code generation, debugging, technical research, and documentation.
+
+All features were tested and validated by Soupla on a physical iPod Classic 6th generation.
 
 ## License
 
