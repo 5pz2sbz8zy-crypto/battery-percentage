@@ -1,0 +1,13 @@
+id = "battery"
+name = "Battery Percentage"
+description = "Status bar battery percentage; themed drawing and On/Off setting."
+version = "1.0.0"
+author = "Soupla"
+license = "GPL-3.0-only"
+repository = "https://github.com/5pz2sbz8zy-crypto/battery-percentage"
+api = "2.6"
+category = "other"
+[[module]]
+name = "main"
+trigger = "always"
+
