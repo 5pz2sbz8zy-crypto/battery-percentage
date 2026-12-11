@@ -1,6 +1,6 @@
 # Battery Percentage
 
-Par Soupla · Version 1.0.0 · [English](README.md)
+Par Soupla · Version 1.0.1 · [English](README.md)
 
 Affiche une estimation du pourcentage de batterie à côté de son icône dans les menus natifs et sur l'écran de lecture.
 
@@ -13,14 +13,17 @@ Affiche une estimation du pourcentage de batterie à côté de son icône dans l
 - Réduction automatique des titres de menus trop longs.
 - Activation et désactivation dans Réglages > Appearance > Battery %.
 - Conservation du réglage et activation sans redémarrage.
+- Icône de réglage native avec effet de reflet.
 
 ## Captures d'écran
 
 | Mode clair | Mode sombre |
 | :---: | :---: |
 | ![Mode clair](screenshots/menu-light.png) | ![Mode sombre](screenshots/menu-dark.png) |
-| **Écran de lecture** | **Réglages d'apparence** |
-| ![Lecture](screenshots/now-playing.png) | ![Réglages](screenshots/settings.png) |
+| **Réglages - Mode clair** | **Réglages - Mode sombre** |
+| ![Réglages](screenshots/settings.png) | ![Réglages sombres](screenshots/settings-dark.png) |
+| **Écran de lecture** | |
+| ![Lecture](screenshots/now-playing.png) | |
 
 ## Compatibilité
 
