@@ -1,6 +1,6 @@
 # Battery Percentage
 
-By Soupla · Version 1.0.0 · [Français](README.fr.md)
+By Soupla · Version 1.0.1 · [Français](README.fr.md)
 
 Displays an estimated battery percentage beside the stock battery icon in native menus and Now Playing.
 
@@ -13,14 +13,17 @@ Displays an estimated battery percentage beside the stock battery icon in native
 - Automatic shortening of long menu titles.
 - On/Off toggle in Settings > Appearance > Battery %.
 - Persistent settings without restarting.
+- Native settings icon with reflection.
 
 ## Screenshots
 
 | Light mode | Dark mode |
 | :---: | :---: |
 | ![Light mode](screenshots/menu-light.png) | ![Dark mode](screenshots/menu-dark.png) |
-| **Now Playing** | **Appearance settings** |
-| ![Now Playing](screenshots/now-playing.png) | ![Settings](screenshots/settings.png) |
+| **Appearance - Light mode** | **Appearance - Dark mode** |
+| ![Settings](screenshots/settings.png) | ![Dark settings](screenshots/settings-dark.png) |
+| **Now Playing** | |
+| ![Now Playing](screenshots/now-playing.png) | |
 
 ## Compatibility
 
